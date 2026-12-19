@@ -3,7 +3,6 @@ name: Deploy to Cloudflare
 on:
   push:
     branches:
-      - main
       - testing67
   workflow_dispatch:
 
